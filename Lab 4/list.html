@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <ul id="myList">
+            <li>test</li>
+        </ul>
+        <form>
+            <input type="text" id="itemText" />
+            <button type="button" onclick="addItem(document.getElementById('itemText').value)">Add Item</button>
+        </form>
+
+        
+    </body>
+    <script>
+        const addItem = (text) => {
+            if (text === "") {
+                alert("Please enter a valid item.")
+                return
+            }
+            const newItem = document.createElement("li")
+            newItem.innerText = text
+            newItem.onclick = () => {
+                newItem.style.color = "red"
+            }
+            delButton = document.createElement("button") 
+            delButton.innerText = "Delete"
+        
+            newItem.appendChild(delButton)
+            delButton.onclick = () => {
+                document.getElementById("myList").removeChild(newItem)
+            }
+
+            document.getElementById("myList").appendChild(newItem)
+            document.getElementById("itemText").value = ""
+            
+        }
+
+    </script>
+</html>

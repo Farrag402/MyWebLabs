@@ -1,0 +1,36 @@
+/* Minimal styles for the todo list (tiny and non-intrusive) */
+:root{
+    --pad:10px;
+    --gap:8px
+}
+html,body{
+    height:100%
+}
+
+#myList{list-style:none;
+    padding:0;
+    margin: var(--gap);
+    max-width:640px
+}
+#myList li{
+    padding:6px 8px;
+    border-bottom:1px solid #000000;
+    display:flex;
+    justify-content:space-between;
+    align-items:center}
+form{
+    max-width:640px;
+    display:flex;
+    gap:8px
+}
+input[type="text"]
+{flex:1;
+ padding:6px;
+ border:1px solid #ccc;
+ border-radius:4px}
+button{
+    padding:6px 8px;
+    border:1px solid #bbb;
+    background:#f7f7f7;
+    border-radius:4px;
+    cursor:pointer}
